@@ -1,0 +1,5 @@
+# Review before launch. This file must be served from the confirmed production domain.
+User-agent: *
+Allow: /
+
+# Add a Sitemap: https://<confirmed-domain>/sitemap.xml line after replacing the sitemap placeholder.
