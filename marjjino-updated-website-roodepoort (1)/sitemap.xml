@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace the reserved .example host with the confirmed production domain before launch. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://marjjino.example/</loc>
+  </url>
+  <url>
+    <loc>https://marjjino.example/privacy.html</loc>
+  </url>
+</urlset>
